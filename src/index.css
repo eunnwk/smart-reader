@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply m-0 antialiased;
+  }
+}
+
+@layer components {
+  .reader-mark {
+    @apply rounded-sm bg-yellow-300/80 px-0.5;
+  }
+
+  .prose-reader h1 {
+    @apply mb-4 mt-8 text-3xl font-bold text-slate-900;
+  }
+
+  .prose-reader h2 {
+    @apply mb-3 mt-6 text-2xl font-semibold text-slate-900;
+  }
+
+  .prose-reader h3 {
+    @apply mb-2 mt-5 text-xl font-semibold text-slate-800;
+  }
+
+  .prose-reader p {
+    @apply mb-4 leading-7 text-slate-700;
+  }
+
+  .prose-reader ul,
+  .prose-reader ol {
+    @apply mb-4 ml-6 space-y-1 text-slate-700;
+  }
+
+  .prose-reader ul {
+    @apply list-disc;
+  }
+
+  .prose-reader ol {
+    @apply list-decimal;
+  }
+
+  .prose-reader code {
+    @apply rounded bg-slate-100 px-1.5 py-0.5 font-mono text-sm text-rose-600;
+  }
+
+  .prose-reader pre {
+    @apply mb-4 overflow-x-auto rounded-lg bg-slate-900 p-4 text-sm text-slate-100;
+  }
+
+  .prose-reader pre code {
+    @apply bg-transparent p-0 text-inherit;
+  }
+
+  .prose-reader blockquote {
+    @apply mb-4 border-l-4 border-slate-300 pl-4 italic text-slate-600;
+  }
+
+  .prose-reader a {
+    @apply text-blue-600 underline hover:text-blue-800;
+  }
+}
